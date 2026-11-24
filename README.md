@@ -4,7 +4,7 @@ Portafolio profesional de **Carlos Muñiz**, estudiante de Ingeniería en Sistem
 
 El sitio funciona como carta de presentación técnica ante reclutadores y clientes: muestra perfil, stack tecnológico, proyectos con casos de estudio, trayectoria y un formulario de contacto.
 
-🔗 **Sitio publicado:** https://carlosmuniz-dev.github.io/portafolio/
+🔗 **Sitio publicado:** https://munix248.github.io/portafolio/
 📄 **CV en PDF:** [docs/cv-carlos-muniz.pdf](docs/cv-carlos-muniz.pdf)
 
 ---
@@ -93,4 +93,4 @@ Y visitar `http://localhost:5500`.
 ## Autor
 
 **Carlos Muñiz** — Ingeniería en Sistemas Computacionales, ITESI
-✉️ munix248@gmail.com · [LinkedIn](https://www.linkedin.com/in/carlosmuniz-dev) · [GitHub](https://github.com/carlosmuniz-dev)
+✉️ munix248@gmail.com · [LinkedIn](https://www.linkedin.com/in/munix248) · [GitHub](https://github.com/munix248)
