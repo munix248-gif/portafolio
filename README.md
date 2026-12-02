@@ -26,7 +26,7 @@ El sitio funciona como carta de presentación técnica ante reclutadores y clien
 3. **Habilidades:** stack clasificado por áreas (Lenguajes, Backend y APIs, Bases de datos, Herramientas, Estoy aprendiendo), sin barras de porcentaje.
 4. **Proyectos:** 4 tarjetas con captura, problema resuelto, etiquetas de tecnologías y enlaces a código y demo. Dos de ellas abren un **modal de caso de estudio** con arquitectura, retos técnicos y métricas.
 5. **Trayectoria:** formación en el ITESI, experiencia, certificaciones, concursos y eventos.
-6. **Contacto:** formulario con validación en JavaScript y enlaces a correo, LinkedIn y GitHub.
+6. **Contacto:** formulario con validación en JavaScript y enlaces a correo y GitHub.
 
 ## Tecnologías empleadas
 
@@ -93,4 +93,4 @@ Y visitar `http://localhost:5500`.
 ## Autor
 
 **Carlos Muñiz** — Ingeniería en Sistemas Computacionales, ITESI
-✉️ munix248@gmail.com · [LinkedIn](https://www.linkedin.com/in/munix248) · [GitHub](https://github.com/munix248-gif)
+✉️ munix248@gmail.com · [GitHub](https://github.com/munix248-gif)
